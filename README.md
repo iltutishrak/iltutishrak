@@ -1,24 +1,21 @@
 ## Ishrak Iltut
 
-I’m a Senior Technical Product Manager at **AWS Applied AI**, where I lead product work on enterprise AI deployments for Amazon Connect Decisions. I work with planners who have to decide what to order, what to question and when to step in.
+I’m a Senior Technical Product Manager at AWS Applied AI. I lead product work on enterprise deployments of Amazon Connect Decisions.
 
-My personal projects explore how to tell whether an agent made a good decision. I start by checking what changed in the underlying system.
+“Ask a planner when the model is unsure” sounds reasonable until you picture the planner opening a queue of hundreds of orders. I’m interested in which of those orders would actually change if someone took a look.
 
-### [Stockroom](https://github.com/iltutishrak/stockroom-agents) · [Try the demo](https://iltutishrak.github.io/stockroom-agents/)
+### [Stockroom](https://iltutishrak.github.io/stockroom-agents/)
 
-Two store agents bid for the last eight cartons. A warehouse accepts their plan, then loses the reply. Should they try again?
+Stockroom is a personal experiment around two fictional stores and a truck about to leave. One store may have called off a promotion. With eight cartons, it pays to check. **Change the load to one carton.** The forecast is just as uncertain, but now the carton goes to the same store either way.
 
-Choose **Lost reply** to inspect the receipt. Then try **Canceled event**. The agents agree with a central planner and still send four cartons to the wrong store. You can replay a local Gemma run, take over as the planner and see what changes.
+With the original eight, I’d give the warehouse one instruction while the planner checks on the promotion. Set aside three for Harbor and one for Hill. Only four cartons depend on the answer.
 
-[1,000 paired simulations](https://github.com/iltutishrak/stockroom-agents#evaluation) · [12 model responses](https://github.com/iltutishrak/stockroom-agents/blob/main/comparison.json) · [Concurrency tests](https://github.com/iltutishrak/stockroom-agents/blob/main/stockroom.test.js)
+[Read the calculation](https://github.com/iltutishrak/stockroom-agents#what-is-the-call-worth) · [Replay the agents’ bids](https://iltutishrak.github.io/stockroom-agents/replay.html)
 
-### Other experiments
+### A few other things I’ve built
 
-| Question | What you can inspect |
-| --- | --- |
-| Can a coding agent pass visible tests and still fail the task? | [swe-eval](https://github.com/iltutishrak/swe-eval) grades patches against held-out tests. |
-| When should a sales agent ask a person? | [Sales handoffs](https://github.com/iltutishrak/sales-agent-handoff-eval) compares 14 fictional requests with saved Claude replies. |
-| Can a successful refund message hide a double payment? | [Refund retries](https://github.com/iltutishrak/refund-agent-retry-eval) checks the ledger after a timeout. |
-| Is growth in API usage profitable? | [Growth Lab](https://github.com/iltutishrak/Growth-Lab) models cohorts, margin and experiment power. |
+In [swe-eval](https://github.com/iltutishrak/swe-eval), I use held-out tests to catch patches that only fix the visible example. In [Refund retries](https://github.com/iltutishrak/refund-agent-retry-eval), the customer gets the same confirmation whether the agent paid them once or twice. The ledger tells you which happened.
+
+[Growth Lab](https://github.com/iltutishrak/Growth-Lab) is where I work through the economics of a usage-based AI API. A developer making more calls can look great on a growth chart. I want to see what’s left after inference costs.
 
 [LinkedIn](https://www.linkedin.com/in/ishrakbiltut/) · [Email](mailto:iltut.ishrak@gmail.com)
