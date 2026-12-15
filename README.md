@@ -1,33 +1,24 @@
-### Hi, I'm Ishrak 👋
+## Ishrak Iltut
 
-Senior Technical Product Manager at **AWS Applied AI**, in Seattle. I ship AI and developer-platform products, and I build on Claude most days.
+I’m a Senior Technical Product Manager at **AWS Applied AI**, where I lead product work on enterprise AI deployments for Amazon Connect Decisions. I work with planners who have to decide what to order, what to question and when to step in.
 
-I spend my time on the part of AI that is easy to underrate: not the model itself, but what happens when you put it in front of real developers and real businesses and ask it to be useful, reliable, and worth paying for. Six years of that at AWS, two FinTech startups before it, and a standing habit of building small things to understand big ones.
+My personal projects explore how to tell whether an agent made a good decision. I start by checking what changed in the underlying system.
 
----
+### [Stockroom](https://github.com/iltutishrak/stockroom-agents) · [Try the demo](https://iltutishrak.github.io/stockroom-agents/)
 
-#### 🔭 What I'm building
+Two store agents bid for the last eight cartons. A warehouse accepts their plan, then loses the reply. Should they try again?
 
-- **[Growth-Lab](https://github.com/iltutishrak/Growth-Lab)**. A single-file growth model for a usage-based AI API platform. Funnel and cohort simulator, an A/B experiment evaluator (frequentist, Bayesian, and a power guardrail), and a Claude-powered analyst that turns the numbers into a written growth brief. Zero dependencies, reads top to bottom.
-- **[evals](https://github.com/iltutishrak/llm-evaluation-playground)**. A tiny LLM evaluation harness that validates its own judge. It shows how exact-match scoring undercounts correct answers, how an LLM judge recovers them, and why you still have to grade the judge against human ground truth before you trust its number. One file, Wilson confidence intervals, runs offline.
-- **[swe-eval](https://github.com/iltutishrak/swe-eval)**. A SWE-bench-style agentic coding harness that grades by execution, not by eyeballing diffs. Held-out pytest suites decide pass@1, every attempt gets a full transcript, a reward-hacking probe separates honest fixes from visible-test gaming, and it runs real SWE-bench Verified instances locally without Docker. Compares Claude across the Opus, Sonnet, and Haiku tiers.
-- **[claude-skills](https://github.com/iltutishrak/claude-skills)**. A personal suite of 12 Claude skills spanning CLI workflows, agent loops, hooks, and MCP connectors. The tools I use to make my own days faster.
+Choose **Lost reply** to inspect the receipt. Then try **Canceled event**. The agents agree with a central planner and still send four cartons to the wrong store. You can replay a local Gemma run, take over as the planner and see what changes.
 
-#### 🛠️ What I work on
+[1,000 paired simulations](https://github.com/iltutishrak/stockroom-agents#evaluation) · [12 model responses](https://github.com/iltutishrak/stockroom-agents/blob/main/comparison.json) · [Concurrency tests](https://github.com/iltutishrak/stockroom-agents/blob/main/stockroom.test.js)
 
-Developer platforms and APIs, usage-based monetization, agentic systems, eval pipelines, and the growth funnel that runs from a developer's first API call to sustained, paying usage. I care about the craft of the everyday interaction as much as the architecture behind it.
+### Other experiments
 
-#### 🧰 Tools
+| Question | What you can inspect |
+| --- | --- |
+| Can a coding agent pass visible tests and still fail the task? | [swe-eval](https://github.com/iltutishrak/swe-eval) grades patches against held-out tests. |
+| When should a sales agent ask a person? | [Sales handoffs](https://github.com/iltutishrak/sales-agent-handoff-eval) compares 14 fictional requests with saved Claude replies. |
+| Can a successful refund message hide a double payment? | [Refund retries](https://github.com/iltutishrak/refund-agent-retry-eval) checks the ledger after a timeout. |
+| Is growth in API usage profitable? | [Growth Lab](https://github.com/iltutishrak/Growth-Lab) models cohorts, margin and experiment power. |
 
-`Python` · `Claude API` · `Amazon Bedrock` · `agent frameworks` · `MCP` · `RAG` · `eval pipelines` · `A/B testing` · `SQL` · `Node.js`
-
----
-
-#### 📍 A bit more
-
-- 🏗️ Externalized a forecasting engine as a paid, usage-based API and owned its acquisition, activation, and monetization funnel
-- 🚀 Co-founded two startups, raised seed, built the early product hands-on
-- 🎓 Civil Engineering, Economics, and CS at UBC, plus Economics and Business Analytics at Harvard Business School Online
-- 💬 Ask me about developer-platform growth, building on Claude, or what AI deployment actually looks like inside large companies
-
-📫 **iltut.ishrak@gmail.com** · [LinkedIn](https://linkedin.com/in/iltutishrak)
+[LinkedIn](https://www.linkedin.com/in/ishrakbiltut/) · [Email](mailto:iltut.ishrak@gmail.com)
