@@ -12,12 +12,18 @@ With the original eight, I’d give the warehouse one instruction while the plan
 
 [Read the calculation](https://github.com/iltutishrak/stockroom-agents#what-is-the-call-worth) · [Replay the agents’ bids](https://iltutishrak.github.io/stockroom-agents/replay.html)
 
-<img width="1120" height="798" alt="Stockroom demo showing a call decision and carton allocations" src="https://github.com/user-attachments/assets/fa763382-2896-417d-a500-1644ef3982c9" />
+
 
 ### A few other things I’ve built
 
-In [swe-eval](https://github.com/iltutishrak/swe-eval), I use held-out tests to catch patches that only fix the visible example. In [Refund retries](https://github.com/iltutishrak/refund-agent-retry-eval), the customer gets the same confirmation whether the agent paid them once or twice. The ledger tells you which happened.
+In [swe-eval](https://github.com/iltutishrak/swe-eval), I use held-out tests to catch patches that only fix the visible example. The [audit and saved runs](https://github.com/iltutishrak/swe-eval/blob/main/RESULTS.md) document a corrected test-edit experiment and the synthetic suite's ceiling: a harness regression check, not a model ranking.
+
+In [Refund retries](https://github.com/iltutishrak/refund-agent-retry-eval), the customer gets the same confirmation whether the agent paid them once or twice. The ledger tells you which happened.
 
 [Growth Lab](https://github.com/iltutishrak/Growth-Lab) is where I work through the economics of a usage-based AI API. A developer making more calls can look great on a growth chart. I want to see what’s left after inference costs.
 
 [LinkedIn](https://www.linkedin.com/in/ishrakbiltut/) · [Email](mailto:iltut.ishrak@gmail.com)
+
+### Stockroom demo
+
+<img width="1120" height="798" alt="Stockroom demo showing a call decision and carton allocations" src="https://github.com/user-attachments/assets/fa763382-2896-417d-a500-1644ef3982c9" />
