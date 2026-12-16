@@ -4,13 +4,15 @@ I’m an Applied AI and senior product leader at AWS Applied AI. I lead product 
 
 “Ask a planner when the model is unsure” sounds reasonable until you picture the planner opening a queue of hundreds of orders. I’m interested in which of those orders would actually change if someone took a look.
 
-### [Stockroom](https://iltutishrak.github.io/stockroom-agents/)
+### [Stockroom — try the demo](https://iltutishrak.github.io/stockroom-agents/)
 
 Stockroom is a personal experiment around two fictional stores and a truck about to leave. One store may have called off a promotion. With eight cartons, it pays to check. **Change the load to one carton.** The forecast is just as uncertain, but now the carton goes to the same store either way.
 
-With the original eight, I’d give the warehouse one instruction while the planner checks on the promotion. Set aside three for Harbor and one for Hill. Only four cartons depend on the answer.
+With the original eight, I’d give the warehouse one instruction while the planner checks on the promotion. Set aside three for Harbor and one for Hill. Only four cartons depend on the answer. In the default scenario, a timely check adds **$2.40 in expected margin after the $4 call cost**.
 
 [Read the calculation](https://github.com/iltutishrak/stockroom-agents#what-is-the-call-worth) · [Replay the agents’ bids](https://iltutishrak.github.io/stockroom-agents/replay.html)
+
+<img width="1120" height="798" alt="Stockroom demo showing a call decision and carton allocations" src="https://github.com/user-attachments/assets/fa763382-2896-417d-a500-1644ef3982c9" />
 
 ### A few other things I’ve built
 
