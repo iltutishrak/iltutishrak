@@ -18,9 +18,9 @@ With the original eight, I’d give the warehouse one instruction while the plan
 
 In [swe-eval](https://github.com/iltutishrak/swe-eval), I use held-out tests to catch patches that only fix the visible example. The [audit and saved runs](https://github.com/iltutishrak/swe-eval/blob/main/RESULTS.md) document a corrected test-edit experiment and the synthetic suite's ceiling: a harness regression check, not a model ranking.
 
-In [Refund retries](https://github.com/iltutishrak/refund-agent-retry-eval), the customer gets the same confirmation whether the agent paid them once or twice. The ledger tells you which happened.
+In [Refund retries](https://github.com/iltutishrak/refund-agent-retry-eval), I compare three policies across 14 simulated cases. Reusing the approval key and checking history at expiry passed 14/14, with $0 excess posted and 6 cases sent for review; a new key on each call passed 6/14, with $230 excess and 2 sent for review.
 
-[Growth Lab](https://github.com/iltutishrak/Growth-Lab) is where I work through the economics of a usage-based AI API. A developer making more calls can look great on a growth chart. I want to see what’s left after inference costs.
+In [Growth Lab](https://github.com/iltutishrak/Growth-Lab), a simulated guided-call experiment lifts activation from 18.5% to 21.1%. Under the model's conversion and margin assumptions, first-month contribution changes from -$109.55 at 4 cents per treated signup to +$170.45 at 2 cents.
 
 [LinkedIn](https://www.linkedin.com/in/ishrakbiltut/) · [Email](mailto:iltut.ishrak@gmail.com)
 
