@@ -1,6 +1,6 @@
 ## Ishrak Iltut
 
-I’m an Applied AI and senior product leader at AWS Applied AI. I lead product work on enterprise deployments of Amazon Connect Decisions.
+I’m an Applied AI and senior product leader at AWS Applied AI. I lead product work on enterprise deployments of AWS Applied AI Solutions.
 
 “Ask a planner when the model is unsure” sounds reasonable until you picture the planner opening a queue of hundreds of orders. I’m interested in which of those orders would actually change if someone took a look.
 
