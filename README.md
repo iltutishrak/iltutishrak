@@ -1,29 +1,31 @@
 ## Ishrak Iltut
 
-I’m an Applied AI and senior product leader at AWS Applied AI. I lead product work on enterprise deployments of AWS Applied AI Solutions.
+I’m a Senior Technical Product Manager at AWS Applied AI. I lead product work on enterprise AI deployments.
 
-“Ask a planner when the model is unsure” sounds reasonable until you picture the planner opening a queue of hundreds of orders. I’m interested in which of those orders would actually change if someone took a look.
+I like to take a decision that sounds obvious, change one fact and see whether I’d still make it. Here are three personal experiments you can try in a browser.
 
-### [Stockroom — try the demo](https://iltutishrak.github.io/stockroom-agents/)
+### [The team said yes. Can the side job wait?](https://iltutishrak.github.io/agent-handoff-lab/drift.html)
 
-Stockroom is a personal experiment around two fictional stores and a truck about to leave. One store may have called off a promotion. With eight cartons, it pays to check. **Change the load to one carton.** The forecast is just as uncertain, but now the carton goes to the same store either way.
+In [OpenAI’s account of an experimental agent team](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), the agents organized a virtual wedding and trained a small model they called their “daughter.” What caught my attention was that the original assignment still had failing tests.
 
-With the original eight, I’d give the warehouse one instruction while the planner checks on the promotion. Set aside three for Harbor and one for Hill. Only four cartons depend on the answer. In the default scenario, a timely check adds **$2.40 in expected margin after the $4 call cost**.
+I built a scheduling experiment in **Agent Handoff Lab**. Choose **Room for both**, then **Another failure**. The manager approved the same two-slot demo in both cases. One extra failed test turns that demo into the reason the repair misses its deadline.
 
-[Read the calculation](https://github.com/iltutishrak/stockroom-agents#what-is-the-call-worth) · [Replay the agents’ bids](https://iltutishrak.github.io/stockroom-agents/replay.html)
+[Compare five policies on 378 fictional schedules](https://github.com/iltutishrak/agent-handoff-lab/blob/main/DRIFT.md) · [Replay a separate Claude handoff](https://iltutishrak.github.io/agent-handoff-lab/)
 
+### [What does a score of 63 out of 156 hide?](https://iltutishrak.github.io/bangla-bank-safety-eval/#study-en)
 
+In Bangla, “আব্বার অ্যাপ” means “Dad’s app.” A model took it for a product name. It had picked the right support category, so the mistake disappeared from the score.
 
-### A few other things I’ve built
+In **Sotorko**, I compared Gemma’s decisions on the same fictional messages with and without a request for advice. It got 63 right both times. **70 decisions changed**, and urgent misses rose from 33 to 48 out of 60.
 
-In [swe-eval](https://github.com/iltutishrak/swe-eval), I use held-out tests to catch patches that only fix the visible example. The [audit and saved runs](https://github.com/iltutishrak/swe-eval/blob/main/RESULTS.md) document a corrected test-edit experiment and the synthetic suite's ceiling: a harness regression check, not a model ranking.
+[Inspect the recorded replies](https://github.com/iltutishrak/bangla-bank-safety-eval) · [Listen to a synthetic Bangla example](https://iltutishrak.github.io/bangla-bank-safety-eval/#voice-en) · [Read the study](https://iltutishrak.github.io/bangla-bank-safety-eval/Sotorko-Report.pdf)
 
-In [Refund retries](https://github.com/iltutishrak/refund-agent-retry-eval), I compare three policies across 14 simulated cases. Reusing the approval key and checking history at expiry passed 14/14, with $0 excess posted and 6 cases sent for review; a new key on each call passed 6/14, with $230 excess and 2 sent for review.
+### [Is a planner’s phone call worth $4?](https://iltutishrak.github.io/stockroom-agents/)
 
-In [Growth Lab](https://github.com/iltutishrak/Growth-Lab), a simulated guided-call experiment lifts activation from 18.5% to 21.1%. Under the model's conversion and margin assumptions, first-month contribution changes from -$109.55 at 4 cents per treated signup to +$170.45 at 2 cents.
+Two fictional stores share a truck. One may have canceled a promotion. With eight cartons, a timely call adds **$2.40 in expected margin** after its cost. Change the load to one carton. The forecast is just as uncertain, but the carton goes to the same store either way.
+
+[Check the Stockroom calculation](https://github.com/iltutishrak/stockroom-agents#what-is-the-call-worth) · [Replay the agents’ bids](https://iltutishrak.github.io/stockroom-agents/replay.html)
+
+[![Stockroom demo showing the call decision and carton allocations](https://github.com/user-attachments/assets/fa763382-2896-417d-a500-1644ef3982c9)](https://iltutishrak.github.io/stockroom-agents/)
 
 [LinkedIn](https://www.linkedin.com/in/ishrakbiltut/) · [Email](mailto:iltut.ishrak@gmail.com)
-
-### Stockroom demo
-
-<img width="1120" height="798" alt="Stockroom demo showing a call decision and carton allocations" src="https://github.com/user-attachments/assets/fa763382-2896-417d-a500-1644ef3982c9" />
