@@ -4,13 +4,13 @@ I’m a Senior Technical Product Manager at AWS Applied AI. I lead product work 
 
 I like to take a decision that sounds obvious, change one fact and see whether I’d still make it. Here are three personal experiments you can try in a browser.
 
-### [The team said yes. Can the side job wait?](https://iltutishrak.github.io/agent-handoff-lab/drift.html)
+### [Can a side job save a deadline?](https://iltutishrak.github.io/agent-handoff-lab/drift.html#diagnostic)
 
-In [OpenAI’s account of an experimental agent team](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), the agents organized a virtual wedding and trained a small model they called their “daughter.” What caught my attention was that the original assignment still had failing tests.
+[OpenAI’s follow-up on EIM-1](https://openai.com/index/surprising-agent-behavior-in-eim1/) changed how I thought about the agents’ side projects. They used small models they trained to test their software. What if the detour actually helped?
 
-I built a scheduling experiment in **Agent Handoff Lab**. Choose **Room for both**, then **Another failure**. The manager approved the same two-slot demo in both cases. One extra failed test turns that demo into the reason the repair misses its deadline.
+In **Agent Handoff Lab**, a repair needs six slots and the team has five. A one-slot demo can save the deadline if it prevents two slots of rework. Move the slider to see how often that bet has to pay off.
 
-[Compare five policies on 378 fictional schedules](https://github.com/iltutishrak/agent-handoff-lab/blob/main/DRIFT.md) · [Replay a separate Claude handoff](https://iltutishrak.github.io/agent-handoff-lab/)
+[Check the 126 paired schedules](https://github.com/iltutishrak/agent-handoff-lab/blob/main/DRIFT.md) · [Replay a separate Claude handoff](https://iltutishrak.github.io/agent-handoff-lab/)
 
 ### [What does a score of 63 out of 156 hide?](https://iltutishrak.github.io/bangla-bank-safety-eval/#study-en)
 
